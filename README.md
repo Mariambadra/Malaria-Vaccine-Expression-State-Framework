@@ -14,16 +14,13 @@ The repository provides the consolidated candidate dataset, expression summaries
 .
 ├── README.md
 ├── DATA_PROVENANCE.md
-└── data/
-    ├── candidate_prioritization/
-    │   ├── Candidate_Master_Table.xlsx
-    │   ├── Supplementary_Table_S1_Expression_Summary.xlsx
-    │   └── Supplementary_Table_S3_Biological_Evidence_Assessment.xlsx
-    │
-    └── chromatin_analysis/
-        ├── Brown_Candidate_Chromatin_Extraction.xlsx
-        ├── Supplementary_Table_S2_Evidence_Synthesis.xlsx
-        └── Supplementary_Table_S4_Evidence_Interpretation.xlsx
+├── Brown_data_analysis.ipynb
+├── Candidate_Master_Table.xlsx
+├── Supplementary_Table_S1_Expression_Summary.xlsx
+├── Supplementary_Table_S3_Biological_Evidence_Assessment.xlsx
+├── Brown_Candidate_Chromatin_Extraction.xlsx
+├── Supplementary_Table_S2_Evidence_Synthesis.xlsx
+├──Supplementary_Table_S4_Evidence_Interpretation.xlsx
 ```
 
 ## Data files

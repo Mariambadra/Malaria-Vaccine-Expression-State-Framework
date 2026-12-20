@@ -43,7 +43,6 @@ Chou et al. (2024) is the source of the single-cell transcriptomic measurements 
 The source measurements were reorganized into a candidate-oriented format, including:
 
 - Proportion of cells with detectable transcript counts.
-- Median normalized gene counts.
 - Mean normalized gene counts.
 
 These measurements describe transcript detection and abundance in the sampled parasite populations. They do not independently establish protein abundance, protein localization, surface accessibility, antibody recognition, or protective immune responses.

@@ -55,7 +55,6 @@ Supplementary Table S1 reorganizes the single-cell transcriptomic measurements r
 The summary includes:
 
 - Proportion of cells with detectable transcript counts.
-- Median normalized gene counts.
 - Mean normalized gene counts.
 
 These measurements describe transcript detection and abundance in the sampled parasite populations. They do not independently establish protein abundance, localization, surface accessibility, antibody recognition, or protective immune activity.

@@ -135,7 +135,6 @@ The source measurements were reorganized into a candidate-oriented summary to fa
 The summarized measurements include:
 
 - Proportion of cells with detectable transcript counts.
-- Median normalized gene counts.
 - Mean normalized gene counts.
 
 ### 3.3 Interpretation and limitations
